@@ -1,0 +1,27 @@
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe.config
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csprojResolveAssemblyReference.cache
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Form1.resources
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Properties.Resources.resources
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.GenerateResource.Cache
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+c:\users\yahia&yaqoub\documents\visual studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
+D:\my\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe.config
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
+D:\my\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+D:\my\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csprojResolveAssemblyReference.cache
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Form1.resources
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Properties.Resources.resources
+D:\my\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.GenerateResource.Cache
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe.config
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.exe
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.pdb
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.exe
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\bin\Debug\CurrencyConverter.pdb
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csprojResolveAssemblyReference.cache
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Form1.resources
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.Properties.Resources.resources
+C:\Users\Lenovo\Documents\Visual Studio 2015\Projects\CurrencyConverter\CurrencyConverter\obj\Debug\CurrencyConverter.csproj.GenerateResource.Cache
